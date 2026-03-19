@@ -1,0 +1,144 @@
+{
+  "projectType": "framework",
+  "projectName": "OpenWrt",
+  "projectDescription": "OpenWrt is a Linux-based open-source firmware framework for embedded devices, providing a fully writable filesystem, package management, and a customizable build system for routers and IoT hardware.",
+  "theme": "aspen",
+  "primaryColor": "#267ba2",
+  "lightColor": "#afd4e4",
+  "darkColor": "#516e82",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Getting Started",
+        "groups": [
+          {
+            "group": "Introduction",
+            "pages": [
+              "introduction",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Installation",
+            "pages": [
+              "installation/build-system-setup",
+              "installation/supported-targets",
+              "installation/flashing-firmware"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Build System",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "build-system/overview",
+              "build-system/menuconfig",
+              "build-system/build-targets"
+            ]
+          },
+          {
+            "group": "Feeds & Packages",
+            "pages": [
+              "build-system/feeds",
+              "build-system/package-makefiles",
+              "build-system/opkg"
+            ]
+          },
+          {
+            "group": "Toolchain",
+            "pages": [
+              "build-system/toolchain",
+              "build-system/cross-compilation",
+              "build-system/kernel-configuration"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Development",
+        "groups": [
+          {
+            "group": "Porting & Targets",
+            "pages": [
+              "development/porting-overview",
+              "development/adding-new-target",
+              "development/device-trees"
+            ]
+          },
+          {
+            "group": "Package Development",
+            "pages": [
+              "development/creating-packages",
+              "development/package-guidelines",
+              "development/kernel-modules"
+            ]
+          },
+          {
+            "group": "Scripts & Utilities",
+            "pages": [
+              "development/scripts-overview",
+              "development/feeds-script",
+              "development/image-generation"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Reference",
+        "groups": [
+          {
+            "group": "Configuration",
+            "pages": [
+              "reference/config-options",
+              "reference/image-options",
+              "reference/kernel-options"
+            ]
+          },
+          {
+            "group": "Supported Hardware",
+            "pages": [
+              "reference/supported-architectures",
+              "reference/target-platforms"
+            ]
+          },
+          {
+            "group": "Contributing",
+            "pages": [
+              "reference/contributing",
+              "reference/submitting-patches",
+              "reference/community"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Fully writable filesystem with opkg package management",
+    "Comprehensive build system with cross-compilation toolchain",
+    "Support for 40+ CPU architectures and hundreds of router/embedded targets",
+    "Feeds system for managing community and official package repositories",
+    "menuconfig-based configuration for packages, kernel, and image options",
+    "ImageBuilder for generating custom firmware images without full compilation",
+    "SDK for building individual packages against a specific OpenWrt release",
+    "LuCI web interface for device management"
+  ],
+  "publicApiSurface": [
+    "make menuconfig",
+    "make",
+    "make clean / dirclean / targetclean",
+    "./scripts/feeds update -a",
+    "./scripts/feeds install -a",
+    "./scripts/feeds list",
+    "make package/<name>/compile",
+    "make package/<name>/install",
+    "make target/linux/compile",
+    "make toolchain/install",
+    "make prereq",
+    "make buildinfo",
+    "make json_overview_image_info"
+  ]
+}
